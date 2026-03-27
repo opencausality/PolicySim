@@ -1,0 +1,54 @@
+ACME E-Commerce Pricing Policy v2.1
+
+Effective Date: January 1, 2026
+Department: Revenue Operations
+
+1. VOLUME DISCOUNT RULE
+   Rule ID: R1 — volume_discount
+   Condition: When a customer's monthly order value exceeds $500
+   Action: Apply a 10% discount on all items in the order
+   Expected outcome: Increases average order value, increases customer retention,
+   may decrease revenue per transaction but increases transaction frequency.
+
+2. FREE SHIPPING THRESHOLD
+   Rule ID: R2 — free_shipping
+   Condition: When an order total is greater than $75 before discount
+   Action: Waive shipping fees (standard shipping only)
+   Expected outcome: Increases order conversion rate, increases average order value
+   as customers add items to reach the threshold, increases customer satisfaction.
+
+3. LOYALTY POINTS MULTIPLIER
+   Rule ID: R3 — loyalty_multiplier
+   Condition: When a loyalty program member places an order
+   Action: Award 2x loyalty points on all purchases (vs. standard 1x)
+   Expected outcome: Increases customer retention rate, increases purchase frequency,
+   decreases short-term revenue due to points redemption costs.
+
+4. PEAK SEASON SURGE PRICING
+   Rule ID: R4 — surge_pricing
+   Condition: When daily order volume exceeds 150% of the 30-day rolling average
+   Action: Apply 5% price increase across all non-discounted items
+   Expected outcome: Increases revenue per transaction, decreases conversion rate
+   during surge periods, increases overall revenue during peak demand.
+
+5. CART ABANDONMENT RECOVERY
+   Rule ID: R5 — cart_recovery
+   Condition: When a customer abandons a cart with value > $50 for more than 24 hours
+   Action: Send automated recovery email with 5% discount offer
+   Expected outcome: Increases conversion rate (estimated 8-15% recovery),
+   slightly decreases average order revenue due to discount, increases customer
+   lifetime value through retained customers.
+
+6. BUNDLE DISCOUNT
+   Rule ID: R6 — bundle_discount
+   Condition: When a customer adds 3 or more items from the same category
+   Action: Apply 8% discount to the category items
+   Expected outcome: Increases average order value, increases product discovery,
+   decreases revenue per item but increases items per order.
+
+NOTES:
+- Rules R1 and R6 may interact: volume discount applies after bundle discount
+- Rule R4 (surge pricing) is automatically suspended when R2 (free shipping) applies
+- All discounts are capped at 25% total per order
+- Policy effectiveness is measured monthly via revenue, conversion rate, and
+  customer lifetime value (CLV) metrics
